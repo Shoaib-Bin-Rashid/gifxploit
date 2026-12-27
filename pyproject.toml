@@ -5,6 +5,24 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "gifxploit"
 version = "0.1.0"
-authors = [{ name="Shoaib Bin Rashid (R3D_XplOiT)" }]
-description = "Ultimate GIF forensic & CTF tool"
+authors = [{ name = "Shoaib Bin Rashid (R3D_XplOiT)" }]
+description = "GIF forensic and CTF analysis tool"
+readme = "README.md"
 requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = [
+    "Pillow>=9.0.0",
+    "pytesseract>=0.3.10",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/Shoaib-Bin-Rashid/gifxploit"
+
+[project.scripts]
+gifxploit = "gifxploit:main"
+
+[tool.setuptools]
+py-modules = ["gifxploit"]

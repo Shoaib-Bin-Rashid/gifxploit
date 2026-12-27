@@ -24,7 +24,7 @@ Extract GCT/LCT palettes, visualize palettes, extract frames, perform multi-fram
 
 ```bash
 # clone
-git clone https://github.com/<your-github-username>/gifxploit.git
+git clone https://github.com/Shoaib-Bin-Rashid/gifxploit.git
 cd gifxploit
 
 # (optional) create virtualenv

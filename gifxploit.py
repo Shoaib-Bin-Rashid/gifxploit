@@ -3,7 +3,7 @@
 GIFXploit - Ultimate All-in-One GIF forensic & CTF tool
 
 Developed by Shoaib Bin Rashid (R3D_XplOiT)
-GitHub: https://github.com/<your-github-username>/gifxploit
+GitHub: https://github.com/Shoaib-Bin-Rashid/gifxploit
 License: MIT
 
 Usage:
